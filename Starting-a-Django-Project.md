@@ -1,6 +1,13 @@
-# Starting a Django Project
-
 The following is a short guide for getting up and running with a new Django project. Many of these steps are optional (and will be labeled accordingly). However, I recommend you follow all of these steps to ensure you have an optimal setup.
+
+## Contents
+- [Initial Setup for a New Machine](#initial-setup-for-a-new-machine)
+- [Creating a Virtual Environment](#creating-a-virtual-environment-optional)
+- [Setting up the Initial Project File Structure](#setting-up-the-initial-project-file-structure)
+- [Running the Development Server](#running-the-development-server)
+- [Creating an Admin Superuser](#creating-an-admin-superuser-optional)
+- [Adding Apps to Your Project](#adding-apps-to-your-project)
+- [Final Considerations](#final-considerations)
 
 ## Initial Setup for a New Machine
 
@@ -100,7 +107,7 @@ Quit the server with CONTROL-C.
 
 You've started the Django development server, a lightweight Web server written purely in Python **for development only**.
 
-## Creating an Admin Superuser
+## Creating an Admin Superuser (optional)
 
 To create an Admin user for your project, run the following:
 
